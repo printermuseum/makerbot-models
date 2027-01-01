@@ -1,0 +1,78 @@
+{
+  "kind": "recreation",
+  "title": "2009, batch 6 to 7",
+  "name": "MakerBot Cupcake CNC",
+  "maker": "MakerBot Industries",
+  "source": "https://www.thingiverse.com/thing:457",
+  "licence": "GPL-2.0",
+  "files": [
+    "x-stage/back.dxf",
+    "x-stage/cap-back.dxf",
+    "x-stage/clamp.dxf",
+    "x-stage/front.dxf",
+    "x-stage/left.dxf",
+    "x-stage/rib.dxf",
+    "x-stage/right.dxf",
+    "x-stage/stage.dxf",
+    "y-stage/back.dxf",
+    "y-stage/build-platform.dxf",
+    "y-stage/build-surface.dxf",
+    "y-stage/clamp.dxf",
+    "y-stage/front.dxf",
+    "y-stage/rib.dxf",
+    "y-stage/stage.dxf",
+    "z-body/back.dxf",
+    "z-body/bearing-bracket.dxf",
+    "z-body/bottom.dxf",
+    "z-body/front.dxf",
+    "z-body/left.dxf",
+    "z-body/middle.dxf",
+    "z-body/power.dxf",
+    "z-body/right.dxf",
+    "z-body/rod-cover.dxf",
+    "z-body/top.dxf",
+    "z-body/z-guide.dxf",
+    "z-body/z-stage.dxf",
+    "assembly.aoi",
+    "Generation 3 motherboard 1.2",
+    "Generation 3 stepper driver 2.3",
+    "Generation 3 Extruder Controller 2.2"
+  ],
+  "ours": [
+    "Wiring and terminations",
+    "MK4 supports",
+    "Optical stops",
+    "Supply and motion hardware"
+  ],
+  "check": {
+    "on": "M7 native bodies compared with the batch 6\u20137 stock import. Display triangles repacked.",
+    "unchanged_parts": 42,
+    "model_sha256": "2fd17507dbf2e5a95607cae6977621918e27d16b25503301ca8154380d2b4c38",
+    "differences": [
+      {
+        "part": "X stage front and cap",
+        "what": "Earlier pulley opening and symmetric caps",
+        "evidence": "Assembly and earlier X drawing, batch 10 guide page 31"
+      },
+      {
+        "part": "Plastruder MK4",
+        "what": "Estimated plate stack and drive",
+        "evidence": "Guide pages 80\u2013123 and 141"
+      },
+      {
+        "part": "Bought parts",
+        "what": "Generic motors, bearings, switches, power supply and fasteners",
+        "evidence": "Kit list, mounting patterns and guide pages 36\u201378 and 149\u2013159"
+      },
+      {
+        "part": "Cables and belts",
+        "what": "Estimated lengths, clips and slack",
+        "evidence": "Guide pages 4, 65 and 139\u2013159"
+      }
+    ]
+  },
+  "notices": [
+    "MakerBot Industries, Cupcake CNC",
+    "Zach Smith, RepRap Research Foundation and MakerBot Industries, Generation 3 electronics"
+  ]
+}
