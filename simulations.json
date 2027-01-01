@@ -6,7 +6,7 @@
  "address": "https://printermuseum.github.io/makerbot-models/",
  "source": "https://github.com/printermuseum/makerbot-models",
  "museum": "https://printermuseum.xyz/makerbot/",
- "card": "models/thing-o-matic/card.jpg"
+ "card": "card.jpg"
 },
 "simulations": [
 {"sim": "thing-o-matic-benchy", "title": "3DBenchy on a MakerBot Thing-O-Matic", "printer": "MakerBot Thing-O-Matic", "firmware": "MakerBot's own firmware", "board": "its two Gen4 processors", "length": "36 min print, then the belt carries it out", "card_at": 2061, "covers": true, "by": "Creative Tools and NTI Group"}
