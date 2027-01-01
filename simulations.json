@@ -1,0 +1,20 @@
+{
+"site": {
+ "title": "MakerBot",
+ "back": "All MakerBots",
+ "about": "MakerBot's Thing-O-Matic of 2010 in its own CAD. Move it by hand, watch it print, or build it step by step.",
+ "address": "https://printermuseum.github.io/makerbot-models/",
+ "source": "https://github.com/printermuseum/makerbot-models",
+ "museum": "https://printermuseum.xyz/makerbot/",
+ "card": "models/thing-o-matic/card.jpg"
+},
+"simulations": [
+{"sim": "thing-o-matic-benchy", "title": "3DBenchy on a MakerBot Thing-O-Matic", "printer": "MakerBot Thing-O-Matic", "firmware": "MakerBot's own firmware", "board": "its two Gen4 processors", "length": "36 min print, then the belt carries it out", "card_at": 2061, "covers": true, "by": "Creative Tools and NTI Group"}
+],
+"models": [
+{"model": "thing-o-matic", "title": "MakerBot Thing-O-Matic", "about": "Move X, Y, Z and the conveyor by hand", "covers": true}
+],
+"guides": [
+{"build": "thing-o-matic", "title": "Build the MakerBot Thing-O-Matic", "about": "MakerBot's wooden kit of 2010, with the moving belt in 160 steps, each with its parts", "card": "Put a MakerBot Thing-O-Matic together step by step: 160 steps in 3D, each with the parts you need."}
+]
+}
