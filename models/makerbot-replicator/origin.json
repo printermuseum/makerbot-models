@@ -51,6 +51,11 @@
         "part": "Upper screw guide",
         "what": "Estimated blind bushing",
         "evidence": "6.6 mm gap between the shaft and the uncut top panel in 18813. No production support drawing."
+      },
+      {
+        "part": "MP370-M3x16mm_socket_cap_bolt-40",
+        "what": "Turned inward and moved 13 mm along X.",
+        "evidence": "Lower left rear nut at X 34.37 was beyond the tip at X 3.39. Matched the two seats above."
       }
     ],
     "method": "Two-way sampled surface distances at 0.1 mm. Preliminary comparison only. No approval stamp."

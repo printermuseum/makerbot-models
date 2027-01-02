@@ -18,6 +18,7 @@
 ],
 "guides": [
 {"build": "thing-o-matic", "title": "Build the MakerBot Thing-O-Matic", "about": "MakerBot's wooden kit of 2010, with the moving belt in 160 steps, each with its parts", "card": "Put a MakerBot Thing-O-Matic together step by step: 160 steps in 3D, each with the parts you need."},
-{"build": "cupcake", "title": "Build the MakerBot Cupcake CNC", "about": "MakerBot's first printer, 2009, in 150 steps, each with its parts", "card": "Put a MakerBot Cupcake CNC together step by step: 150 steps in 3D, each with the parts you need."}
+{"build": "cupcake", "title": "Build the MakerBot Cupcake CNC", "about": "MakerBot's first printer, 2009, in 150 steps, each with its parts", "card": "Put a MakerBot Cupcake CNC together step by step: 150 steps in 3D, each with the parts you need."},
+{"build": "makerbot-replicator", "title": "Build the MakerBot Replicator", "about": "MakerBot's wooden printer of 2012, sold ready built, so the order is ours, in 150 steps, each with its parts", "card": "Put a MakerBot Replicator together step by step: 150 steps in 3D, each with the parts you need."}
 ]
 }
