@@ -1,0 +1,58 @@
+{
+  "kind": "recreation",
+  "title": "2012, two heads",
+  "name": "MakerBot Replicator",
+  "maker": "MakerBot Industries",
+  "source": "https://www.thingiverse.com/thing:18813",
+  "check": {
+    "on": "2027-01-02",
+    "model_sha256": "049d91d1912b55376ec8314317de11cc71c422453ffbf7d4978bd4611be1d3ed",
+    "source_sha256": "05ad5d3bf60e6daa7c63f30bdb72239e13d8cbbfaf1efef55530239869951b7b",
+    "published_sha256": "049d91d1912b55376ec8314317de11cc71c422453ffbf7d4978bd4611be1d3ed",
+    "parts_compared_with_design": 509,
+    "unchanged_parts": 371,
+    "differences": [
+      {
+        "part": "MP1710-M3x5mm_socket_cap_bolt-4, MP1710-M3x5mm_socket_cap_bolt-5, MP191-M3x10mm_socket_cap_bolt-1, MP191-M3x10mm_socket_cap_bolt-10, MP191-M3x10mm_socket_cap_bolt-2, MP191-M3x10mm_socket_cap_bolt-3, MP191-M3x10mm_socket_cap_bolt-4, MP191-M3x10mm_socket_cap_bolt-5, MP191-M3x10mm_socket_cap_bolt-6, MP191-M3x10mm_socket_cap_bolt-7, MP191-M3x10mm_socket_cap_bolt-8, MP191-M3x10mm_socket_cap_bolt-9, MP193-M3x20mm_socket_cap_bolt-101, MP193-M3x20mm_socket_cap_bolt-102, MP1947-M3x45-Socket_Cap_Bolt-1, MP1947-M3x45-Socket_Cap_Bolt-2, MP1947-M3x45-Socket_Cap_Bolt-3, MP1947-M3x45-Socket_Cap_Bolt-4, MP1947-M3x45-Socket_Cap_Bolt-5, MP1947-M3x45-Socket_Cap_Bolt-6, MP2692-M3x31mm_socket_cap_bolt-1, MP2692-M3x31mm_socket_cap_bolt-2, MP2692-M3x31mm_socket_cap_bolt-3, MP2692-M3x31mm_socket_cap_bolt-4, MP2774-M3x35mm_socket_cap_bolt-1, MP2774-M3x35mm_socket_cap_bolt-2, MP370-M3x16mm_socket_cap_bolt-1, MP370-M3x16mm_socket_cap_bolt-10, MP370-M3x16mm_socket_cap_bolt-100, MP370-M3x16mm_socket_cap_bolt-11, MP370-M3x16mm_socket_cap_bolt-12, MP370-M3x16mm_socket_cap_bolt-13, MP370-M3x16mm_socket_cap_bolt-14, MP370-M3x16mm_socket_cap_bolt-15, MP370-M3x16mm_socket_cap_bolt-16, MP370-M3x16mm_socket_cap_bolt-17, MP370-M3x16mm_socket_cap_bolt-18, MP370-M3x16mm_socket_cap_bolt-19, MP370-M3x16mm_socket_cap_bolt-2, MP370-M3x16mm_socket_cap_bolt-20, MP370-M3x16mm_socket_cap_bolt-21, MP370-M3x16mm_socket_cap_bolt-22, MP370-M3x16mm_socket_cap_bolt-23, MP370-M3x16mm_socket_cap_bolt-24, MP370-M3x16mm_socket_cap_bolt-25, MP370-M3x16mm_socket_cap_bolt-26, MP370-M3x16mm_socket_cap_bolt-27, MP370-M3x16mm_socket_cap_bolt-28, MP370-M3x16mm_socket_cap_bolt-29, MP370-M3x16mm_socket_cap_bolt-3, MP370-M3x16mm_socket_cap_bolt-30, MP370-M3x16mm_socket_cap_bolt-31, MP370-M3x16mm_socket_cap_bolt-32, MP370-M3x16mm_socket_cap_bolt-33, MP370-M3x16mm_socket_cap_bolt-34, MP370-M3x16mm_socket_cap_bolt-35, MP370-M3x16mm_socket_cap_bolt-36, MP370-M3x16mm_socket_cap_bolt-37, MP370-M3x16mm_socket_cap_bolt-38, MP370-M3x16mm_socket_cap_bolt-39, MP370-M3x16mm_socket_cap_bolt-4, MP370-M3x16mm_socket_cap_bolt-40, MP370-M3x16mm_socket_cap_bolt-41, MP370-M3x16mm_socket_cap_bolt-42, MP370-M3x16mm_socket_cap_bolt-43, MP370-M3x16mm_socket_cap_bolt-44, MP370-M3x16mm_socket_cap_bolt-45, MP370-M3x16mm_socket_cap_bolt-46, MP370-M3x16mm_socket_cap_bolt-47, MP370-M3x16mm_socket_cap_bolt-48, MP370-M3x16mm_socket_cap_bolt-49, MP370-M3x16mm_socket_cap_bolt-5, MP370-M3x16mm_socket_cap_bolt-50, MP370-M3x16mm_socket_cap_bolt-51, MP370-M3x16mm_socket_cap_bolt-52, MP370-M3x16mm_socket_cap_bolt-53, MP370-M3x16mm_socket_cap_bolt-54, MP370-M3x16mm_socket_cap_bolt-55, MP370-M3x16mm_socket_cap_bolt-56, MP370-M3x16mm_socket_cap_bolt-57, MP370-M3x16mm_socket_cap_bolt-58, MP370-M3x16mm_socket_cap_bolt-6, MP370-M3x16mm_socket_cap_bolt-60, MP370-M3x16mm_socket_cap_bolt-61, MP370-M3x16mm_socket_cap_bolt-62, MP370-M3x16mm_socket_cap_bolt-63, MP370-M3x16mm_socket_cap_bolt-7, MP370-M3x16mm_socket_cap_bolt-72, MP370-M3x16mm_socket_cap_bolt-73, MP370-M3x16mm_socket_cap_bolt-74, MP370-M3x16mm_socket_cap_bolt-75, MP370-M3x16mm_socket_cap_bolt-76, MP370-M3x16mm_socket_cap_bolt-77, MP370-M3x16mm_socket_cap_bolt-78, MP370-M3x16mm_socket_cap_bolt-79, MP370-M3x16mm_socket_cap_bolt-8, MP370-M3x16mm_socket_cap_bolt-80, MP370-M3x16mm_socket_cap_bolt-81, MP370-M3x16mm_socket_cap_bolt-82, MP370-M3x16mm_socket_cap_bolt-83, MP370-M3x16mm_socket_cap_bolt-84, MP370-M3x16mm_socket_cap_bolt-85, MP370-M3x16mm_socket_cap_bolt-86, MP370-M3x16mm_socket_cap_bolt-87, MP370-M3x16mm_socket_cap_bolt-88, MP370-M3x16mm_socket_cap_bolt-89, MP370-M3x16mm_socket_cap_bolt-9, MP370-M3x16mm_socket_cap_bolt-90, MP370-M3x16mm_socket_cap_bolt-91, MP370-M3x16mm_socket_cap_bolt-92, MP370-M3x16mm_socket_cap_bolt-93, MP370-M3x16mm_socket_cap_bolt-94, MP370-M3x16mm_socket_cap_bolt-95, MP370-M3x16mm_socket_cap_bolt-96, MP370-M3x16mm_socket_cap_bolt-97, MP370-M3x16mm_socket_cap_bolt-98, MP370-M3x16mm_socket_cap_bolt-99, MP856-M3x25mm_socket_cap_bolt-1, MP856-M3x25mm_socket_cap_bolt-2, MP919-M3x6mm_socket_cap_bolt-2, MP919-M3x6mm_socket_cap_bolt-3, MP919-M3x6mm_socket_cap_bolt-4, MP919-M3x6mm_socket_cap_bolt-5, MP919-M3x6mm_socket_cap_bolt-6",
+        "what": "M3 socket screw with cosmetic thread",
+        "evidence": "MakerBot 18813 placed STL comparison. Board placement uses 16058 and 16059. Added hardware details are estimates."
+      },
+      {
+        "part": "MP2313-Stepper_motor_acme_threaded_285mm-1",
+        "what": "Tr8x8 cosmetic thread",
+        "evidence": "MakerBot 18813 placed STL comparison. Board placement uses 16058 and 16059. Added hardware details are estimates."
+      },
+      {
+        "part": "MP2729-Makerbot_MightyBoard-Rev_E-1",
+        "what": "Rev E layout replaces the envelope",
+        "evidence": "MakerBot 18813 placed STL comparison. Board placement uses 16058 and 16059. Added hardware details are estimates."
+      },
+      {
+        "part": "MP2751-M3-nylon_inserted-hex_nut-1, MP2751-M3-nylon_inserted-hex_nut-10, MP2751-M3-nylon_inserted-hex_nut-2, MP2751-M3-nylon_inserted-hex_nut-3, MP2751-M3-nylon_inserted-hex_nut-4, MP2751-M3-nylon_inserted-hex_nut-5, MP2751-M3-nylon_inserted-hex_nut-6, MP2751-M3-nylon_inserted-hex_nut-7, MP2751-M3-nylon_inserted-hex_nut-8, MP2751-M3-nylon_inserted-hex_nut-9",
+        "what": "Lock collar and nylon insert added",
+        "evidence": "MakerBot 18813 placed STL comparison. Board placement uses 16058 and 16059. Added hardware details are estimates."
+      },
+      {
+        "part": "SD card-1",
+        "what": "Contacts and lock tab added",
+        "evidence": "MakerBot 18813 placed STL comparison. Board placement uses 16058 and 16059. Added hardware details are estimates."
+      },
+      {
+        "part": "MP2343-Botstep_17_Rev_E-5",
+        "what": "Driver seated on Rev E headers and repeated for five axes",
+        "evidence": "MakerBot 18813 placed STL comparison. Board placement uses 16058 and 16059. Added hardware details are estimates."
+      },
+      {
+        "part": "Labels and wiring",
+        "what": "Estimated graphics and routing",
+        "evidence": "Front photograph by jabella and positions of the clips and terminals in 18813"
+      },
+      {
+        "part": "Upper screw guide",
+        "what": "Estimated blind bushing",
+        "evidence": "6.6 mm gap between the shaft and the uncut top panel in 18813. No production support drawing."
+      }
+    ],
+    "method": "Two-way sampled surface distances at 0.1 mm. Preliminary comparison only. No approval stamp."
+  }
+}

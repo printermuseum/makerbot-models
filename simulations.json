@@ -2,7 +2,7 @@
 "site": {
  "title": "MakerBot",
  "back": "All MakerBots",
- "about": "MakerBot's Cupcake CNC of 2009 and Thing-O-Matic of 2010 in their own CAD. Move them by hand, watch a print, or build one step by step.",
+ "about": "MakerBot's Cupcake CNC of 2009, Thing-O-Matic of 2010, and Replicator of 2012 in their own CAD. Move them by hand, watch a print, or build one step by step.",
  "address": "https://printermuseum.github.io/makerbot-models/",
  "source": "https://github.com/printermuseum/makerbot-models",
  "museum": "https://printermuseum.xyz/makerbot/",
@@ -13,7 +13,8 @@
 ],
 "models": [
 {"model": "thing-o-matic", "title": "MakerBot Thing-O-Matic", "about": "Move X, Y, Z and the conveyor by hand", "covers": true},
-{"model": "cupcake", "title": "MakerBot Cupcake CNC", "about": "MakerBot's first printer, 2009, move X, Y and Z by hand", "covers": true}
+{"model": "cupcake", "title": "MakerBot Cupcake CNC", "about": "MakerBot's first printer, 2009, move X, Y and Z by hand", "covers": true},
+{"model": "makerbot-replicator", "title": "MakerBot Replicator", "about": "MakerBot's wooden printer of 2012 with two heads, move X, Y and Z by hand"}
 ],
 "guides": [
 {"build": "thing-o-matic", "title": "Build the MakerBot Thing-O-Matic", "about": "MakerBot's wooden kit of 2010, with the moving belt in 160 steps, each with its parts", "card": "Put a MakerBot Thing-O-Matic together step by step: 160 steps in 3D, each with the parts you need."},
