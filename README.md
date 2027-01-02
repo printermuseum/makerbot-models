@@ -11,13 +11,13 @@ MakerBot's early 3D printers in their own CAD, in the browser: **https://printer
 
 The history, the specifications and the original files are in the [Printer Museum Archives](https://printermuseum.xyz/makerbot/). The pages load the museum's shared [viewer](https://github.com/printermuseum/viewer).
 
-## Licences
+## Licenses
 
-Each printer keeps the licence of its design. Please credit its makers.
+Each printer keeps the license of its design. Please credit its makers.
 
-| What | Licence |
+| What | License |
 |---|---|
-| `models/thing-o-matic` | MakerBot Industries' drawings of the Thing-O-Matic and its Generation 4 boards, [GPL 3.0](https://www.gnu.org/licenses/gpl-3.0.html), as MakerBot's specification sheet and the boards say, changed: put together from the flat drawings; screws, belts, cables, print head details and joints added by the Printer Museum; the Arduino Mega from Arduino's reference design (CC BY-SA). Same licence. Source: the [design file](https://github.com/printermuseum/archives/tree/main/brands/makerbot/thing-o-matic/model). |
+| `models/thing-o-matic` | MakerBot Industries' drawings of the Thing-O-Matic and its Generation 4 boards, [GPL 3.0](https://www.gnu.org/licenses/gpl-3.0.html), as MakerBot's specification sheet and the boards say, changed: put together from the flat drawings; screws, belts, cables, print head details and joints added by the Printer Museum; the Arduino Mega from Arduino's reference design (CC BY-SA). Same license. Source: the [design file](https://github.com/printermuseum/archives/tree/main/brands/makerbot/thing-o-matic/model). |
 | 3DBenchy | public domain, by Creative Tools and NTI Group |
 | `models/cupcake` (also the build guide) | MakerBot's laser drawings of the [Cupcake CNC](https://www.thingiverse.com/thing:457), GPL 2.0. Generation 3 electronics by Zach Smith, RepRap Research Foundation and MakerBot Industries, GPL 2.0 (Extruder Controller: GPL 2.0 and 3.0, both stated). Joints, wiring and fitted hardware are ours, also GPL 2.0. [Editable source](https://github.com/printermuseum/makerbot-models/releases/tag/cupcake), credits: `models/cupcake/CREDITS.md` |
 
